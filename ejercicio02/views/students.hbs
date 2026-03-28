@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Estudiantes</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 700px; margin: 40px auto; padding: 0 20px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { border: 1px solid #ccc; padding: 10px 14px; text-align: left; }
+        th { background: #4a6cf7; color: white; }
+        tr:nth-child(even) { background: #f9f9f9; }
+        .highlight { background: #d4edda !important; font-weight: bold; color: #155724; }
+        .badge { background: #28a745; color: white; padding: 2px 8px; border-radius: 12px; font-size: 0.8em; }
+        nav a { margin-right: 15px; color: #4a6cf7; text-decoration: none; }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <a href="/">Inicio</a>
+        <a href="/about">Acerca de</a>
+        <a href="/students">Estudiantes</a>
+    </nav>
+
+    <h1>Lista de Estudiantes</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Nombre</th>
+                <th>Nota</th>
+                <th>Estado</th>
+            </tr>
+        </thead>
+        <tbody>
+            {{#each students}}
+            <tr {{#if highlight}}class="highlight"{{/if}}>
+                <td>{{@index}}</td>
+                <td>{{name}}</td>
+                <td>{{grade}}</td>
+                <td>
+                    {{#if highlight}}
+                    <span class="badge">Destacado</span>
+                    {{else}}
+                    Aprobado
+                    {{/if}}
+                </td>
+            </tr>
+            {{/each}}
+        </tbody>
+    </table>
+
+    <p><small>* Los estudiantes con nota mayor a 15 aparecen resaltados en verde.</small></p>
+</body>
+
+</html>

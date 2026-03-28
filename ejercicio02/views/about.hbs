@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Acerca del Curso</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 600px; margin: 40px auto; padding: 0 20px; }
+        .info-card { background: #f0f4ff; border-left: 4px solid #4a6cf7; padding: 20px; border-radius: 4px; }
+        .info-card h2 { margin-top: 0; color: #2d3a8c; }
+        .info-card p { margin: 8px 0; }
+        nav a { margin-right: 15px; color: #4a6cf7; text-decoration: none; }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <a href="/">Inicio</a>
+        <a href="/about">Acerca de</a>
+        <a href="/students">Estudiantes</a>
+    </nav>
+
+    <h1>Acerca del Curso</h1>
+
+    <div class="info-card">
+        <h2>{{courseName}}</h2>
+        <p><strong>Profesor:</strong> {{teacher}}</p>
+        <p><strong>Ciclo:</strong> {{cycle}}</p>
+        <p><strong>Fecha:</strong> {{date}}</p>
+        <p><strong>Descripcion:</strong> {{description}}</p>
+    </div>
+</body>
+
+</html>
